@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinéo — Mini-cave d'affinage sobre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="nav-logo"><img src="logo-affineo.png" alt="Affinéo — Caves d'affinage" class="nav-logo-img"></div>
+    <ul class="nav-links">
+      <li><a href="#probleme">Le problème</a></li>
+      <li><a href="#solution">La solution</a></li>
+      <li><a href="#offres">Offres</a></li>
+      <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+      <li><a href="#equipe">Équipe</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#contact">Nous joindre</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow hero-eyebrow">Hackathon · Mini-cave d'affinage sobre</span>
+      <h1 class="hero-name">Affi<em>néo</em></h1>
+      <p class="hero-slogan">La maturation du fromage, pilotée avec la précision d'un capteur et la sobriété d'une cave de pierre.</p>
+      <p class="hero-desc">Affinéo propose différentes tailles de caves d'affinage semi-automatiques, économes en énergie et réparables, pensées pour les petits producteurs fromagers. Le producteur choisit son fromage, la cave adapte température, humidité et aération pour garantir un affinage régulier, sans expertise technique.</p>
+      <div class="hero-cta">
+        <a href="#solution" class="btn btn-primary">Découvrir la solution</a>
+        <a href="#fonctionnalites" class="btn btn-ghost">Voir les fonctionnalités</a>
+      </div>
+    </div>
+    <div class="dial-wrap">
+      <div>
+        <div class="dial">
+          <svg viewBox="0 0 120 120">
+            <circle class="dial-ring-bg" cx="60" cy="60" r="52"/>
+            <circle class="dial-ring" cx="60" cy="60" r="52"/>
+          </svg>
+          <div class="dial-center">
+            <div class="dial-temp">12°C</div>
+            <div class="dial-label">Affinage en cours</div>
+          </div>
+        </div>
+        <div class="dial-sub">
+          <span>Humidité <strong>92%</strong></span>
+          <span>Jour <strong>14 / 28</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= PROBLEME ================= -->
+<section class="problem" id="probleme">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Le problème</span>
+      <h2>Affiner un fromage sans cave professionnelle, c'est jouer contre la physique.</h2>
+      <p>Les petits producteurs fromagers disposent rarement des moyens techniques et financiers nécessaires pour investir dans des caves d'affinage professionnelles — alors qu'ils doivent garantir des conditions stables pour assurer la qualité et la régularité de leurs produits.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <h3>Des paramètres difficiles à maîtriser</h3>
+        <p>Température, humidité relative, aération, durée d'affinage : les travaux scientifiques montrent que ces paramètres jouent un rôle essentiel dans la qualité finale des fromages. Sans outil adapté, ils sont difficiles à surveiller en continu.</p>
+      </div>
+      <div class="problem-card reveal">
+        <h3>Un investissement hors de portée</h3>
+        <p>Les caves professionnelles existantes sont coûteuses et surdimensionnées pour une petite exploitation. Résultat : des pertes de production, une qualité irrégulière, et un frein à la valorisation des filières locales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUTION ================= -->
+<section class="solution" id="solution">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">La solution</span>
+      <h2>Une mini-cave qui choisit les bons réglages à la place du producteur.</h2>
+      <p>Le producteur sélectionne simplement le type de fromage à affiner : la cave adapte automatiquement les paramètres recommandés, sobre en énergie, réparable et économiquement accessible.</p>
+    </div>
+    <div class="solution-grid">
+      <ul class="solution-points reveal">
+        <li>
+          <span class="point-icon">1</span>
+          <div>
+            <h4>Un profil d'affinage par fromage</h4>
+            <p>Chaque fromage a ses conditions optimales (température, humidité, aération, durée, pH cible). Une base de données associe automatiquement le bon profil au fromage sélectionné.</p>
+          </div>
+        </li>
+        <li>
+          <span class="point-icon">2</span>
+          <div>
+            <h4>Un suivi intelligent en continu</h4>
+            <p>La cave mesure température, humidité et temps d'affinage en temps réel, et génère un indicateur d'avancement, des alertes en cas de dérive, et un historique de production.</p>
+          </div>
+        </li>
+        <li>
+          <span class="point-icon">3</span>
+          <div>
+            <h4>Un écran pour tout piloter</h4>
+            <p>Un écran intégré permet de choisir le fromage et de gérer les paramètres à contrôler, sans expertise technique requise.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="prototype-card reveal">
+        <img src="cuve-prototype.png" alt="Prototype de la mini-cave d'affinage Affinéo, version réelle 3000L" class="prototype-img">
+        <div class="prototype-caption">
+          <span class="eyebrow">Prototype</span>
+          <p>Modélisation de la mini-cave : capteurs intégrés, système d'aération, modules de rangement et interface utilisateur, en configuration individuelle ou mutualisée.</p>
+        </div>
+      </div>
+    </div>
+</section>
+
+<!-- ================= OFFRES ================= -->
+<section class="offers" id="offres">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Nos offres</span>
+      <h2>Une taille de cave pour chaque producteur</h2>
+      <p>Trois gammes pensées selon le volume de production, du petit producteur qui démarre à l'atelier déjà bien installé.</p>
+    </div>
+    <div class="offer-grid">
+      <div class="offer-card reveal">
+        <span class="offer-size">Taille S</span>
+        <h3>La Petite</h3>
+        <p class="offer-target">Adaptée aux très petits producteurs</p>
+        <div class="offer-volume">250 <span>L</span></div>
+        <div class="offer-price">1 500 € – 2 500 €</div>
+      </div>
+      <div class="offer-card offer-card--highlight reveal">
+        <span class="offer-size">Taille M</span>
+        <h3>La Moyenne</h3>
+        <p class="offer-target">Pour les petits producteurs qui ont besoin d'un minimum de place</p>
+        <div class="offer-volume">1 000 <span>L</span></div>
+        <div class="offer-price">4 000 € – 7 000 €</div>
+      </div>
+      <div class="offer-card reveal">
+        <span class="offer-size">Taille L</span>
+        <h3>La Grande — Modèle premium</h3>
+        <p class="offer-target">Pour les producteurs « moyens » qui ont besoin de davantage de place</p>
+        <div class="offer-volume">3 000 <span>L</span></div>
+        <div class="offer-price">13 000 € – 15 000 €</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FONCTIONNALITES ================= -->
+<section class="features" id="fonctionnalites">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Fonctionnalités principales</span>
+      <h2>Tout ce qu'il faut pour affiner, sans tout réapprendre.</h2>
+      <p>Trois briques pensées pour rester simples à l'usage, économes en énergie et réparables sur le long terme.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card reveal">
+        <span class="feature-tag">Profils</span>
+        <h3>Profils d'affinage par fromage</h3>
+        <p>Une base de données associe automatiquement température, humidité, aération et durée recommandées à chaque fromage sélectionné.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-tag">Alertes</span>
+        <h3>Alertes en cas de dérive</h3>
+        <p>Dès qu'un paramètre s'écarte du profil cible, une alerte prévient le producteur pour qu'il puisse réagir à temps.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-tag">Suivi</span>
+        <h3>Indicateur d'avancement</h3>
+        <p>Un indicateur visuel suit la progression de l'affinage en temps réel, du premier jour jusqu'à la maturité du fromage.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-tag">Historique</span>
+        <h3>Historique de production</h3>
+        <p>Chaque cycle d'affinage est enregistré, pour garder une trace de la régularité et de la qualité dans le temps.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-tag">Écran</span>
+        <h3>Interface de pilotage</h3>
+        <p>Un écran intégré permet de choisir le fromage à affiner et d'ajuster les paramètres directement sur la cave.</p>
+      </div>
+      <div class="feature-card reveal">
+        <span class="feature-tag">Modularité</span>
+        <h3>Caves en série</h3>
+        <p>Plusieurs mini-caves peuvent être associées "en série" pour augmenter la capacité, du kit individuel à la cave mutualisée.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EQUIPE ================= -->
+<section class="team" id="equipe">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">L'équipe</span>
+      <h2>Qui est derrière Affinéo</h2>
+      <p>Une équipe de 9 personnes, chacune responsable d'un volet du projet, de la veille scientifique à la stratégie business.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-avatar">FD</div>
+        <h3>Flavie Delrieu</h3>
+        <div class="role">Chef d'équipe : coordination et planification</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">FG</div>
+        <h3>François Garoux</h3>
+        <div class="role">Veille scientifique et technique</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">LD</div>
+        <h3>Loann Delmas</h3>
+        <div class="role">Veille concurrentielle, marketing et commerciale</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">MD</div>
+        <h3>Maxime Delgado</h3>
+        <div class="role">Veille sociétale et environnementale de type PESTEL</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">AF</div>
+        <h3>Aubin Fournel</h3>
+        <div class="role">Stratégie et Business model</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">NC</div>
+        <h3>Nolann Caboux</h3>
+        <div class="role">Outils informatique et gestion de l'information</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">ML</div>
+        <h3>Mohamed Medhi Larbech</h3>
+        <div class="role">Plan conceptuel</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">AD</div>
+        <h3>Alima Diarra</h3>
+        <div class="role">Plan conceptuel</div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">MD</div>
+        <h3>Margot Duclercq</h3>
+        <div class="role">Communication</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROADMAP ================= -->
+<section class="roadmap" id="roadmap">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Roadmap</span>
+      <h2>Du prototype à la commercialisation</h2>
+      <p>Le hackathon est la première étape d'un projet pensé pour aller plus loin, avec deux modèles économiques en vue : le kit individuel et la cave mutualisée entre producteurs d'un même territoire.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-track">
+        <div class="tl-step done reveal">
+          <div class="tl-dot">✅</div>
+          <h3>Prototype réalisé</h3>
+          <p>Modélisation 3D de la cave, des capteurs et de l'interface utilisateur.</p>
+          <span class="tl-status">Fait</span>
+        </div>
+        <div class="tl-step active reveal">
+          <div class="tl-dot">🔄</div>
+          <h3>Tests utilisateurs</h3>
+          <p>Validation des profils d'affinage avec de petits producteurs fromagers.</p>
+          <span class="tl-status">En cours</span>
+        </div>
+        <div class="tl-step reveal">
+          <div class="tl-dot">📅</div>
+          <h3>Déploiement bêta</h3>
+          <p>Installation de kits individuels et d'une cave mutualisée pilote.</p>
+          <span class="tl-status">À venir</span>
+        </div>
+        <div class="tl-step reveal">
+          <div class="tl-dot">🚀</div>
+          <h3>Commercialisation</h3>
+          <p>Mini-caves de 250 L à 700 L, vendues à l'unité ou par lots, avec mode d'emploi et formation.</p>
+          <span class="tl-status">À venir</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Nous joindre</span>
+      <h2>Une question, un partenariat, une envie d'en savoir plus ?</h2>
+      <p>Écrivez-nous, l'équipe Affinéo vous répondra avec plaisir.</p>
+    </div>
+    <a class="contact-email reveal" href="mailto:affi.néo@gmail.com">affi.néo@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Affinéo</strong> — Projet de hackathon « Mini-cave d'affinage sobre »</p>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
